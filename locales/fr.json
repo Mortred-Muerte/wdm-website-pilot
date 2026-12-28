@@ -1,6 +1,9 @@
 {
   "language": "fr",
   "text": {
+    "PORTFOLIO": "PORTFOLIO",
+    "Explore Studio Alder’s booking website and the SCULPO online store.": "Découvrez le site de réservation de Studio Alder et la boutique en ligne SCULPO.",
+    "View live demo": "Voir la démo en ligne",
     "Skip to main content": "Aller au contenu principal",
     "Management": "Gestion",
     "Why WDM?": "Pourquoi WDM ?",
@@ -151,6 +154,10 @@
     "WDM — All rights reserved.": "WDM — Tous droits réservés."
   },
   "attributes": {
+    "Open the Studio Alder demo in a new tab": "Ouvrir la démo Studio Alder dans un nouvel onglet",
+    "Preview of the Studio Alder homepage": "Aperçu de la page d’accueil de Studio Alder",
+    "Open the SCULPO demo in a new tab": "Ouvrir la démo SCULPO dans un nouvel onglet",
+    "Preview of the SCULPO homepage": "Aperçu de la page d’accueil de SCULPO",
     "WDM home": "Accueil WDM",
     "Toggle navigation": "Ouvrir ou fermer la navigation",
     "Main navigation": "Navigation principale",
