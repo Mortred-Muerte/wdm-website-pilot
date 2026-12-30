@@ -2,7 +2,7 @@
   "language": "fr",
   "text": {
     "PORTFOLIO": "PORTFOLIO",
-    "Explore Studio Alder’s booking website and the SCULPO online store.": "Découvrez le site de réservation de Studio Alder et la boutique en ligne SCULPO.",
+    "Explore QUARLEPT’s renovation website, Studio Alder’s booking site and the SCULPO online store.": "Découvrez le site vitrine de QUARLEPT, le site de réservation de Studio Alder et la boutique en ligne SCULPO.",
     "View live demo": "Voir la démo en ligne",
     "Skip to main content": "Aller au contenu principal",
     "Management": "Gestion",
@@ -111,9 +111,6 @@
     "A LOOK AT WHAT'S NEXT": "À VENIR",
     "Sample Work": "Exemples de réalisations",
     "Live examples are on the way. In the meantime, let's talk about your idea.": "Des exemples seront bientôt disponibles en ligne. En attendant, parlons de votre projet.",
-    "Live Demo": "Démo en ligne",
-    "Coming Soon": "bientôt disponible",
-    "Discuss a professional website": "Parler d’un site professionnel",
     "Discuss a business website": "Parler d’un site professionnel avancé",
     "Discuss an online store": "Parler d’une boutique en ligne",
     "ABOUT WDM": "À PROPOS DE WDM",
@@ -154,6 +151,8 @@
     "WDM — All rights reserved.": "WDM — Tous droits réservés."
   },
   "attributes": {
+    "Open the QUARLEPT demo in a new tab": "Ouvrir la démo QUARLEPT dans un nouvel onglet",
+    "Preview of the QUARLEPT homepage": "Aperçu de la page d’accueil de QUARLEPT",
     "Open the Studio Alder demo in a new tab": "Ouvrir la démo Studio Alder dans un nouvel onglet",
     "Preview of the Studio Alder homepage": "Aperçu de la page d’accueil de Studio Alder",
     "Open the SCULPO demo in a new tab": "Ouvrir la démo SCULPO dans un nouvel onglet",
