@@ -175,9 +175,7 @@ body.update-request-open{overflow:hidden}
 .process-card>.process-number{display:block;font-size:34px;line-height:1;font-weight:700;letter-spacing:-.04em;margin-bottom:24px}
 .process-card h3{font-size:15px;line-height:1.45;letter-spacing:-.015em}
 .sample-preview{display:flex;justify-content:center;align-items:center;min-height:245px;padding:30px 20px;border-radius:24px;font-size:clamp(24px,2.8vw,37px);font-weight:750;line-height:1.08;letter-spacing:-.04em;text-align:center}
-.sample-blue{background:#d9f0fe}
-.sample-green{background:#e3f6f2}
-.sample-light{background:#f4ffff}
+.sample-blue,.sample-green,.sample-light{background:#FFFFFF}
 .sample-card h3{margin:23px 0 13px;font-size:14px;letter-spacing:0;font-weight:400;color:#4c6862}
 .sample-card>a{font-size:13px;display:inline-flex;align-items:center;gap:10px}
 .contact-intro{padding:78px 0;background:linear-gradient(100deg,#c8fbff,#f5fffa);text-align:center}
